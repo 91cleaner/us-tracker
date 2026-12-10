@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T19:05:40.521798+00:00",
+  "checked_at": "2026-12-10T20:59:59.919905+00:00",
   "macro_run": "success",
   "house_run": "success",
   "files_present": {
@@ -14,7 +14,7 @@
     },
     "us-house-filings.json": {
       "status": "present",
-      "records": 4888
+      "records": 4893
     },
     "us-events.json": {
       "status": "present",
