@@ -1,49 +1,49 @@
 {
-  "checked_at": "2026-12-14T22:55:25.104257+00:00",
+  "checked_at": "2026-12-16T01:21:49.019517+00:00",
   "attempted": 8,
-  "rows": 4,
+  "rows": 7,
   "filings": [
     {
-      "filing_id": "2026-20034897",
+      "filing_id": "2026-20038041",
+      "status": "no_verified_rows",
+      "rows": 0
+    },
+    {
+      "filing_id": "2026-20037982",
       "status": "parsed_needs_review",
       "rows": 1
     },
     {
-      "filing_id": "2026-20034891",
+      "filing_id": "2026-20037936",
+      "status": "parsed_needs_review",
+      "rows": 4
+    },
+    {
+      "filing_id": "2026-20037991",
       "status": "no_verified_rows",
       "rows": 0
     },
     {
-      "filing_id": "2026-20034869",
+      "filing_id": "2026-9116437",
       "status": "no_verified_rows",
       "rows": 0
     },
     {
-      "filing_id": "2026-9116197",
-      "status": "no_verified_rows",
-      "rows": 0
-    },
-    {
-      "filing_id": "2026-20034800",
+      "filing_id": "2026-20038015",
       "status": "parsed_needs_review",
       "rows": 2
     },
     {
-      "filing_id": "2026-20034717",
+      "filing_id": "2026-20036867",
       "status": "no_verified_rows",
       "rows": 0
     },
     {
-      "filing_id": "2026-20034851",
+      "filing_id": "2026-20037975",
       "status": "no_verified_rows",
       "rows": 0
-    },
-    {
-      "filing_id": "2026-20034836",
-      "status": "parsed_needs_review",
-      "rows": 1
     }
   ],
-  "last_attempted_filing_id": "2026-20034836",
+  "last_attempted_filing_id": "2026-20037975",
   "warning": "Digital text only. All extracted trades require source review. No OCR, no guessed rows."
 }
