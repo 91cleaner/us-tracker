@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-20T10:56:06.454891+00:00",
-  "macro_run": "failure",
+  "checked_at": "2026-12-21T13:13:08.323522+00:00",
+  "macro_run": "success",
   "house_run": "success",
   "files_present": {
     "us-macro.json": true,
