@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-22",
  "source": "Lobbying Disclosure Act filings (lda.gov API v1)",
  "source_url": "https://lda.gov/api/",
  "note": "데이터상 의뢰인 이름이 회사명으로 시작하는 공시만 합산. 외부 로비회사 보고는 수입(income), 자체 로비는 지출(expenses). 법안 번호는 활동 설명에서 자동 추출(회기 미표기) — 원문 확인 필요. 로비스트 개인 이름 미저장.",
@@ -620,8 +620,8 @@
   },
   "BRK.B": {
    "query": "BERKSHIRE HATHAWAY",
-   "filings": 39,
-   "total_usd": 3600000.0,
+   "filings": 41,
+   "total_usd": 4120000.0,
    "by_quarter": {
     "2025-2A": 30000.0,
     "2025-2T": 50000.0,
@@ -630,6 +630,7 @@
     "2025-Q3": 560000.0,
     "2025-Q4": 440000.0,
     "2025-RR": 0.0,
+    "2026-2A": 520000.0,
     "2026-Q1": 600000.0,
     "2026-Q2": 490000.0,
     "2026-Q3": 500000.0
@@ -637,40 +638,44 @@
    "top_issues": [
     [
      "Taxation/Internal Revenue Code",
-     22
+     24
     ],
     [
      "Energy/Nuclear",
-     22
+     24
     ],
     [
      "Homeland Security",
-     10
+     12
     ],
     [
      "Trade (domestic/foreign)",
-     8
+     10
     ],
     [
      "Environment/Superfund",
-     7
+     9
     ],
     [
      "Transportation",
-     2
+     4
     ]
    ],
    "bills_mentioned": [
     [
      "HR 4776",
-     8
+     10
     ],
     [
      "HR 1",
-     5
+     7
     ],
     [
      "HR 5225",
+     5
+    ],
+    [
+     "HR 3898",
      5
     ],
     [
@@ -678,36 +683,32 @@
      4
     ],
     [
+     "HR 6336",
+     4
+    ],
+    [
+     "HR 6633",
+     4
+    ],
+    [
+     "HR 9340",
+     4
+    ],
+    [
+     "HR 9022",
+     4
+    ],
+    [
+     "HR 9260",
+     4
+    ],
+    [
+     "HR 7305",
+     4
+    ],
+    [
      "HR 471",
      3
-    ],
-    [
-     "S 1462",
-     3
-    ],
-    [
-     "HR 3898",
-     3
-    ],
-    [
-     "HR 5366",
-     3
-    ],
-    [
-     "HR 7825",
-     3
-    ],
-    [
-     "HR 8790",
-     2
-    ],
-    [
-     "HR 8780",
-     2
-    ],
-    [
-     "HR 6336",
-     2
     ]
    ],
    "source_url": "https://lda.gov/filings/public/filing/search/?client=BERKSHIRE%20HATHAWAY"
@@ -3577,8 +3578,8 @@
   },
   "ORCL": {
    "query": "ORACLE",
-   "filings": 160,
-   "total_usd": 25110000.0,
+   "filings": 161,
+   "total_usd": 27110000.0,
    "by_quarter": {
     "2025-1T": 20000.0,
     "2025-2T": 90000.0,
@@ -3589,6 +3590,7 @@
     "2025-Q4": 3580000.0,
     "2025-RR": 0.0,
     "2026-1T": 50000.0,
+    "2026-2A": 2000000.0,
     "2026-3A": 60000.0,
     "2026-Q1": 3370000.0,
     "2026-Q2": 3230000.0,
@@ -3597,37 +3599,37 @@
    "top_issues": [
     [
      "Veterans",
-     81
+     82
     ],
     [
      "Computer Industry",
-     60
+     61
     ],
     [
      "Defense",
-     43
+     44
     ],
     [
      "Budget/Appropriations",
-     40
+     41
     ],
     [
      "Telecommunications",
-     35
+     36
     ],
     [
      "Health Issues",
-     34
+     35
     ]
    ],
    "bills_mentioned": [
     [
      "HR 2683",
-     9
+     12
     ],
     [
      "S 3519",
-     9
+     11
     ],
     [
      "HR 1",
@@ -3639,34 +3641,34 @@
     ],
     [
      "S 2296",
-     6
+     7
     ],
     [
      "HR 6875",
-     6
+     7
     ],
     [
      "HR 8800",
-     6
+     7
     ],
     [
      "HR 4016",
      5
     ],
     [
-     "S 2572",
-     4
-    ],
-    [
      "HR 5885",
-     4
+     5
     ],
     [
      "S 3150",
-     4
+     5
     ],
     [
-     "S 4784",
+     "HR 9340",
+     5
+    ],
+    [
+     "S 2572",
      4
     ]
    ],
@@ -4214,8 +4216,8 @@
   },
   "AMGN": {
    "query": "AMGEN",
-   "filings": 197,
-   "total_usd": 32695000.0,
+   "filings": 198,
+   "total_usd": 32845000.0,
    "by_quarter": {
     "2025-2A": 2580000.0,
     "2025-Q1": 4766500.0,
@@ -4225,7 +4227,7 @@
     "2025-RR": 0.0,
     "2026-1T": 0.0,
     "2026-2T": 5000.0,
-    "2026-Q1": 3774000.0,
+    "2026-Q1": 3924000.0,
     "2026-Q2": 3654000.0,
     "2026-Q3": 4390000.0,
     "2026-RR": 0.0
@@ -4253,7 +4255,7 @@
     ],
     [
      "Pharmacy",
-     17
+     18
     ]
    ],
    "bills_mentioned": [
@@ -5929,7 +5931,7 @@
   },
   "BLK": {
    "query": "BLACKROCK",
-   "filings": 90,
+   "filings": 91,
    "total_usd": 9795000.0,
    "by_quarter": {
     "2025-1A": 60000.0,
@@ -5971,7 +5973,7 @@
     ],
     [
      "Environment/Superfund",
-     4
+     5
     ]
    ],
    "bills_mentioned": [
@@ -7892,7 +7894,7 @@
   },
   "AEP": {
    "query": "AMERICAN ELECTRIC POWER",
-   "filings": 60,
+   "filings": 61,
    "total_usd": 6423000.0,
    "by_quarter": {
     "2025-1@": 20000.0,
@@ -7914,7 +7916,7 @@
    "top_issues": [
     [
      "Energy/Nuclear",
-     35
+     36
     ],
     [
      "Environment/Superfund",
