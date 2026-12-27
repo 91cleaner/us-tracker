@@ -1,39 +1,39 @@
 {
-  "checked_at": "2026-12-26T11:46:33.339572+00:00",
+  "checked_at": "2026-12-27T11:53:40.230725+00:00",
   "datasets": {
     "congress_bills": {
       "path": "data/us/bills.json",
       "status": "present",
       "records": 3161,
       "members": 537,
-      "source_updated": "2026-12-25 19:14 UTC"
+      "source_updated": "2026-12-26 18:11 UTC"
     },
     "congress_trades": {
       "path": "data/us/trades.json",
       "status": "present",
-      "records": 6410,
+      "records": 6390,
       "data_kind": "reported_disclosures_not_verified_executions",
-      "source_updated": "2026-12-25 18:59 UTC"
+      "source_updated": "2026-12-26 17:50 UTC"
     },
     "house_ptr_candidates": {
       "path": "data/us/house-ptr-candidates.json",
       "status": "present",
       "records": 712,
       "data_kind": "machine_parsed_candidates_require_review",
-      "source_updated": "2026-12-26T11:46:33.269916+00:00"
+      "source_updated": "2026-12-27T11:53:40.107829+00:00"
     },
     "house_filings": {
       "path": "data/us-house-filings.json",
       "status": "present",
       "records": 4930,
-      "source_updated": "2026-12-26T11:46:28.346315+00:00"
+      "source_updated": "2026-12-27T11:53:34.300669+00:00"
     },
     "us_macro": {
       "path": "data/us-macro.json",
       "status": "present",
       "records": 1825,
       "series": 5,
-      "source_updated": "2026-12-26T11:46:27.703230+00:00"
+      "source_updated": "2026-12-27T11:53:33.956319+00:00"
     },
     "historical_events": {
       "path": "data/us-events.json",
